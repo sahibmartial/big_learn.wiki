@@ -1,1 +1,1 @@
-# Biento disponible
+# Voici le manuel d'utilisation
